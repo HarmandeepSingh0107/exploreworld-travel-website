@@ -1,0 +1,145 @@
+
+
+.continent-page {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    color: #F3EFE6;
+}
+
+
+.continent-hero {
+    text-align: center;
+    padding: 75px 25px;
+    background: rgba(13, 28, 45, 0.88);
+    border: 1px solid rgba(216, 184, 121, 0.28);
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.continent-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(34px, 5vw, 54px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 12px 0 20px;
+    color: #F3EFE6;
+}
+
+.continent-hero h1 span {
+    color: #D8B879;
+}
+
+.continent-hero p:not(.tagline) {
+    max-width: 650px;
+    margin: auto;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #C5D0DA;
+}
+
+
+.places-section {
+    margin-top: 75px;
+}
+
+.places-section > h2 {
+    width: fit-content;
+    margin: 0 auto 40px;
+    padding-bottom: 14px;
+    text-align: center;
+    font-size: 36px;
+    line-height: 1.3;
+    color: #F3EFE6;
+    border-bottom: 2px solid #B99A61;
+}
+
+.places-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+.place-card {
+    overflow: hidden;
+    background: rgba(13, 28, 45, 0.9);
+    border: 1px solid rgba(216, 184, 121, 0.22);
+    border-radius: 14px;
+    transition: transform 0.35s ease, border 0.35s ease;
+}
+
+.place-card:hover {
+    transform: translateY(-8px);
+    border-color: #B99A61;
+}
+
+.place-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.place-card:hover img {
+    transform: scale(1.07);
+}
+
+.place-content {
+    padding: 23px;
+}
+
+.place-content h3 {
+    margin-bottom: 12px;
+    font-size: 23px;
+    color: #D8B879;
+}
+
+.place-content p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #C5D0DA;
+}
+
+
+.back-link {
+    display: inline-block;
+    margin-top: 45px;
+    padding: 13px 22px;
+    color: #14243B;
+    background: #D8B879;
+    border: 1px solid #D8B879;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.back-link:hover {
+    background: #EBD4A7;
+    border-color: #EBD4A7;
+    color: #14243B;
+    transform: translateY(-3px);
+}
+
+
+@media (max-width: 800px) {
+    .places-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .places-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .continent-hero {
+        padding: 50px 18px;
+    }
+
+    .places-section > h2 {
+        font-size: 29px;
+    }
+}
